@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.mypy_cache/
+.env
+data/raw/
+data/parquet/
+data/splits/
+artifacts/
+web/node_modules/
+web/dist/
+.DS_Store
